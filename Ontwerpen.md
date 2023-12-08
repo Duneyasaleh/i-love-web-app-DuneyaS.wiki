@@ -1,0 +1,5 @@
+Voor het (we-love-web-project )heb ik besloten om een gedragschaal toe te voegen om gedachten en processen te verkennen, abstracte begrippen over te brengen en de oplossingsrichting inzichtelijk te maken. Bij het ontwerpen van de homepagina heb ik ervoor gekozen om minimale JavaScript te gebruiken, zodat de basisfunctionaliteit toegankelijk is zonder afhankelijk te zijn van scripts. Hoewel ik wel van plan ben om aan het einde enkele animaties toe te voegen, ligt de focus in eerste instantie op het creëren van een toegankelijke basis zonder JavaScript.
+
+Na feedback tijdens een assessment  heb ik besloten om meer tools te integreren in mijn project. Het implementeren van een breakpoint is een van de stappen die ik heb genomen na mijn gesprek en ik heb gemerkt dat dit een waardevolle toevoeging is. Dit wil ik niet alleen voor dit project gebruiken, maar ook voor al mijn toekomstige projecten om een betere structuur en meer flexibiliteit in mijn ontwikkelingsproces te brengen.
+
+![image](https://github.com/Duneyasaleh/i-love-web-app-DuneyaS/assets/54691201/fe779b62-d93a-405d-9e23-f20f97789f03)
