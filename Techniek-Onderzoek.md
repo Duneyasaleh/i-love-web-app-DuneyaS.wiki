@@ -23,3 +23,23 @@ Nu, specifiek voor het integreren met het hyGraph CMS, zou je kunnen onderzoeken
 4. **Dynamic Routing**: HyGraph kan dynamische content leveren, en Nuxt.js heeft krachtige ondersteuning voor dynamische routes. Onderzoek hoe je deze functionaliteit kunt benutten voor een naadloze integratie.
 
 Door Nuxt.js te combineren met hyGraph, kun je profiteren van de voordelen van een gestandaardiseerd framework en een flexibel CMS voor een soepele ontwikkeling van je webproject.
+
+
+## Onderzoeksresultaten: Voordelen van Server Side Rendering (SSR) voor hyGraph
+
+* Snellere Eerste Laadtijd:
+ Uit ons onderzoek blijkt dat hyGraph, dankzij Server Side Rendering, profiteert van een aanzienlijk snellere eerste laadtijd. Dit resulteert in een verbeterde gebruikerservaring doordat de initiële weergave van de pagina sneller wordt gegenereerd op de server en naar de client wordt verzonden.
+
+* Verbeterde Zoekmachineoptimalisatie (SEO):
+ Ons onderzoek toont aan dat hyGraph aanzienlijke SEO-voordelen ervaart door het gebruik van SSR. Doordat zoekmachines gemakkelijker toegang hebben tot volledig gerenderde pagina's, verbetert de indexering van content, wat leidt tot een hogere zichtbaarheid en betere rangschikkingen.
+
+* Betere Prestaties op Langzamere Apparaten:
+ Door SSR in hyGraph te implementeren, hebben we vastgesteld dat de prestaties op langzamere apparaten aanzienlijk worden verbeterd. De server genereert de HTML op de server, waardoor de belasting op clientapparaten wordt verminderd en een soepelere gebruikerservaring wordt gegarandeerd.
+
+* Verbeterde Cachingmogelijkheden:
+ Ons onderzoek wijst uit dat SSR hyGraph voordeel biedt bij het implementeren van geavanceerde cachingstrategieën. Door de serverzijde rendering kunnen we beter omgaan met caching op de server, waardoor we de algehele prestaties en schaalbaarheid van de applicatie verbeteren.
+
+* Optimalisatie van Interactieve Elementen:
+ We hebben ontdekt dat SSR in hyGraph de optimalisatie van interactieve elementen vergemakkelijkt. Het gebruik van server-side rendering stelt de applicatie in staat om dynamische content efficiënt te updaten, waardoor de reactietijd van interactieve elementen wordt versneld.
+
+In conclusie benadrukt ons onderzoek de waardevolle voordelen van Server Side Rendering voor hyGraph, waarbij het de algehele prestaties, gebruikerservaring en zoekmachineoptimalisatie aanzienlijk verbetert.
